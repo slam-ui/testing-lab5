@@ -8,7 +8,7 @@ test.beforeEach(async ({ request }) => {
 test('T01 вход, выход и повторный вход', async ({ page }) => {
   await login(page);
   const header = page.locator('header');
-  await expect(header.getByText(USER.username, { exact: true }).first()).toBeVisible();
+  await expect(header.getByText('Учебная ошибка', { exact: true })).toBeVisible();
   await expect(header.getByText(USER.group, { exact: true }).first()).toBeVisible();
 
   await logout(page);

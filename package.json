@@ -1,0 +1,16 @@
+{
+  "name": "testing-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №6: запуск браузерных тестов в GitHub Actions (проект testing-lab5)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:list": "playwright test --project=chromium --list",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "typescript": "5.9.3"
+  }
+}
